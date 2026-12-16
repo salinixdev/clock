@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  color: antiquewhite;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #212121;
+}
+.container {
+  position: relative;
+}
+
+.clock {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    145deg,
+    #555,
+    #292929
+  );
+
+  border: 8px solid #777;
+
+  box-shadow:
+    0 0 0 3px #222,
+    0 0 12px rgba(0, 0, 0, 0.8),
+    inset 0 0 10px rgba(255, 255, 255, 0.25),
+    inset 0 -8px 15px rgba(0, 0, 0, 0.6);
+}
+
+.clock span {
+  position: absolute;
+  transform: rotate(calc(30deg * var(--i)));
+  inset: 12px;
+  text-align: center;
+   /* display: flex;  */
+  justify-content: center;
+  align-items: center;
+}
+
+.clock span b{
+  transform: rotate(calc(-30deg * var(--i)));
+  display: inline-block;
+  font-size: 20px;
+}
+
+.clock::before {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffffff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.hand {
+  position: absolute;
+  left: 50%;
+  bottom: 50%;
+  width: 4px;
+  height: var(--h);
+  transform-origin: bottom;
+  z-index: 1;
+}
+
+.hand i {
+  display: block;
+  width: 4px;
+  height: 100%;
+  background-color: var(--clr);
+  border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
